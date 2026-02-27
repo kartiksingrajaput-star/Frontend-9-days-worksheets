@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+</head>
+<body>
+   <div style="display: flex; flex-direction: 
+   row;justify-content: center;">
+   </div>
+   <h1>counter project</h1>
+<h1 id="countid" style="font-size: 100px; text-align: center;">0</h1>
+
+   <div>
+<button onclick="increment()" 
+style="color: rgba(224, 10, 10, 0.849); border-radius: none; background-color: rgb(255, 228, 196); margin: 5px;"> increment</button>
+<button onclick="reset()" 
+style="color: rgba(12, 11, 11, 0.849); border-radius: none; background-color: rgb(19, 202, 19); margin: 5px">reset</button>
+<button onclick="decrement()" 
+style="color: rgba(238, 238, 238, 0.849); border-radius: none; background-color: rgb(231, 8, 8); margin: 5px"> decrement</button>
+</div>
+<div>
+</div>
+<script>
+let h1tag= document.getElementById("countid");
+console.log(h1tag)
+
+
+let button=document.getElementById("xyz");
+//button.onclick= function(){
+// alert("button cliked")   
+//}
+
+let count=0;
+function increment(){
+count=count+1;
+h1tag.textContent=count;
+
+}
+function decrement(){
+count=count-1;
+h1tag.textContent=count;
+}
+function reset(){
+h1tag.textContent=0;
+
+}
+
+//inline, onevents
+</script>
+
+
+
+
+
+
+
+
+</body>
+</html>
